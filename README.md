@@ -2,6 +2,8 @@
 Weekly lab portfolio for my Networks and Systems Security module including Python notebooks.
 
 <h1 align="center">Module Reflection</h1>
+<h1 align="center">By: Arnas Budrys</h1>
+<h1 align="center">Student ID Number: 33844383</h1>
 
 <p align="justify">In the Networks and Systems Security module I did the practicals using Python and Google Colab. That involved Wapiti for web vulnerability scanning, static analysis of a Windows app, Nmap for port scanning and security testing of a local AI model as well as some basic Python programming.</p>
 
