@@ -7,7 +7,7 @@ Weekly lab portfolio for my Networks and Systems Security module including Pytho
 
 <p align="justify">In the Networks and Systems Security module I did the practicals using Python and Google Colab. That involved Wapiti for web vulnerability scanning, static analysis of a Windows app, Nmap for port scanning and security testing of a local AI model as well as some basic Python programming.</p>
 
-<p align="justify">I had a few problems actually, indentation errors from the code that I'd copied and pasted, a file that was missing when we were hashing, a missing Nmap library and Ollama just wouldn't connect. All of those things being fixed really highlighted the importance of reading the error messages and making sure your environment is all correctly set up.</p>
+<p align="justify">I had a few problems actually, indentation errors from the code that I'd copied and pasted, a file that was missing when I was hashing, a missing Nmap library and Ollama just wouldn't connect. All of those things being fixed really highlighted the importance of reading the error messages and making sure the environment is all correctly set up.</p>
 
 <p align="justify">Security tools can help you find information but the results have to be checked. Finding "http" in a file for instance doesn't necessarily mean it's malicious. I also learned that you should only test on systems where you have permission.</p>
 
